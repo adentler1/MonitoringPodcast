@@ -24,7 +24,20 @@
     <itunes:category text="News">
       <itunes:category text="Business News"/>
     </itunes:category>
-    <lastBuildDate>Mon, 30 Nov 2026 21:08:42 +0100</lastBuildDate>
+    <lastBuildDate>Thu, 03 Dec 2026 08:06:13 +0100</lastBuildDate>
+    <item>
+      <title>December 03, 2026 - María López &amp; Alexander Dentler</title>
+      <link>https://monitoring-monetary-policy-in-mexico.webflow.io/</link>
+      <description>Briefing on Mexican monetary policy for December 03, 2026. Host: María López. Analyst: Alexander Dentler. Topics covered: news roundup, economic data updates, and central bank calendar. Covers 12 news items and 4 data topics.</description>
+      <guid>https://github.com/adentler1/MonitoringPodcast/releases/download/episode-2026-12-03/MonitoringMinutes_03_12_2026.mp3</guid>
+      <pubDate>Thu, 03 Dec 2026 08:05:49 +0100</pubDate>
+      <enclosure url="https://github.com/adentler1/MonitoringPodcast/releases/download/episode-2026-12-03/MonitoringMinutes_03_12_2026.mp3" length="3146021" type="audio/mpeg"/>
+      <itunes:author>Alexander Dentler</itunes:author>
+      <itunes:duration>2:11</itunes:duration>
+      <itunes:summary>Briefing on Mexican monetary policy for December 03, 2026. Host: María López. Analyst: Alexander Dentler. Topics covered: news roundup, economic data updates, and central bank calendar. Covers 12 news items and 4 data topics.</itunes:summary>
+      <itunes:explicit>no</itunes:explicit>
+      <itunes:episodeType>full</itunes:episodeType>
+    </item>
     <item>
       <title>Corrected Deep Dive: November 5 Banxico Minutes - Ignacio Crane &amp; Alexander Dentler</title>
       <link>https://monitoring-monetary-policy-in-mexico.webflow.io/</link>
