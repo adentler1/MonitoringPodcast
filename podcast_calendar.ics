@@ -6,68 +6,8 @@ METHOD:PUBLISH
 X-WR-CALNAME:MonitoringMexico Podcast
 X-WR-CALDESC:Expected data releases and podcast triggers
 BEGIN:VEVENT
-UID:28055b81fea10d60@monitoringmexico.podcast
-DTSTAMP:20261231T070408Z
-DTSTART;VALUE=DATE:20261231
-SUMMARY:📈 CPI release (est.)
-DESCRIPTION:Estimated CPI data release.\nBased on last observation: 2026-12
- -01 + 30d cycle.\n\nPodcast threshold: {'type': 'any_new_data'}\nPODCAST: 
- Triggers episode if new data arrives (monthly/quarterly wrapper).\n\nPrep 
- checklist:\n  [ ] Review previous VAR forecast accuracy vs actual\n  [ ] C
- heck if oil/corn/FX auxiliary predictors are current\n  [ ] Verify INEGI B
- IE/BISE API responding
-CATEGORIES:data_release
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:15dfc81764ba0db5@monitoringmexico.podcast
-DTSTAMP:20261231T070408Z
-DTSTART;VALUE=DATE:20261231
-SUMMARY:📈 CommodityPrices release (est.)
-DESCRIPTION:Estimated CommodityPrices data release.\nBased on last observat
- ion: 2026-11-01 + 30d cycle.\n\nPodcast threshold: {'type': 'any_new_data'
- }\nPODCAST: Triggers episode if new data arrives (monthly/quarterly wrappe
- r).
-CATEGORIES:data_release
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:286c9629f4a17cb5@monitoringmexico.podcast
-DTSTAMP:20261231T070408Z
-DTSTART;VALUE=DATE:20261231
-SUMMARY:📈 BanxicoSPF release (est.)
-DESCRIPTION:Estimated BanxicoSPF data release.\nBased on last observation: 
- 2026-12-01 + 30d cycle.\n\nPodcast threshold: {'type': 'any_new_data'}\nPO
- DCAST: Triggers episode if new data arrives (monthly/quarterly wrapper).
-CATEGORIES:data_release
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:ed95d4cd31e9adb9@monitoringmexico.podcast
-DTSTAMP:20261231T070408Z
-DTSTART;VALUE=DATE:20261231
-SUMMARY:📈 ConsumerConfidence release (est.)
-DESCRIPTION:Estimated ConsumerConfidence data release.\nBased on last obser
- vation: 2026-11-01 + 30d cycle.\n\nPodcast threshold: {'type': 'any_new_da
- ta'}\nPODCAST: Triggers episode if new data arrives (monthly/quarterly wra
- pper).
-CATEGORIES:data_release
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:abd69f1db92bc313@monitoringmexico.podcast
-DTSTAMP:20261231T070408Z
-DTSTART;VALUE=DATE:20261231
-SUMMARY:📈 WageDynamics release (est.)
-DESCRIPTION:Estimated WageDynamics data release.\nBased on last observation
- : 2026-11-01 + 30d cycle.\n\nPodcast threshold: {'type': 'any_new_data'}\n
- PODCAST: Triggers episode if new data arrives (monthly/quarterly wrapper).
-CATEGORIES:data_release
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:aa58875b421a2510@monitoringmexico.podcast
-DTSTAMP:20261231T070408Z
+DTSTAMP:20270102T075528Z
 DTSTART;VALUE=DATE:20270130
 SUMMARY:📈 CPI release (est.)
 DESCRIPTION:Estimated CPI data release.\nBased on last observation: 2026-12
@@ -81,7 +21,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:0f73a9b7ba02699a@monitoringmexico.podcast
-DTSTAMP:20261231T070408Z
+DTSTAMP:20270102T075528Z
 DTSTART;VALUE=DATE:20270130
 SUMMARY:📈 CommodityPrices release (est.)
 DESCRIPTION:Estimated CommodityPrices data release.\nBased on last observat
@@ -93,7 +33,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:088984d539735e64@monitoringmexico.podcast
-DTSTAMP:20261231T070408Z
+DTSTAMP:20270102T075528Z
 DTSTART;VALUE=DATE:20270130
 SUMMARY:📈 BanxicoSPF release (est.)
 DESCRIPTION:Estimated BanxicoSPF data release.\nBased on last observation: 
@@ -104,7 +44,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:d006c92935c74cc9@monitoringmexico.podcast
-DTSTAMP:20261231T070408Z
+DTSTAMP:20270102T075528Z
 DTSTART;VALUE=DATE:20270130
 SUMMARY:📈 ConsumerConfidence release (est.)
 DESCRIPTION:Estimated ConsumerConfidence data release.\nBased on last obser
@@ -116,7 +56,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:334fa2c86b6db3f1@monitoringmexico.podcast
-DTSTAMP:20261231T070408Z
+DTSTAMP:20270102T075528Z
 DTSTART;VALUE=DATE:20270130
 SUMMARY:📈 WageDynamics release (est.)
 DESCRIPTION:Estimated WageDynamics data release.\nBased on last observation
@@ -126,12 +66,12 @@ CATEGORIES:data_release
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:d7a7803c1d94deae@monitoringmexico.podcast
-DTSTAMP:20261231T070408Z
-DTSTART;VALUE=DATE:20270130
+UID:4fdc3d7248a07b68@monitoringmexico.podcast
+DTSTAMP:20270102T075528Z
+DTSTART;VALUE=DATE:20270201
 SUMMARY:📈 NonfinancialLending release (est.)
 DESCRIPTION:Estimated NonfinancialLending data release.\nBased on last obse
- rvation: 2026-12-31 + 30d cycle.\n\nPodcast threshold: {'type': 'any_new_d
+ rvation: 2027-01-02 + 30d cycle.\n\nPodcast threshold: {'type': 'any_new_d
  ata'}\nPODCAST: Triggers episode if new data arrives (monthly/quarterly wr
  apper).
 CATEGORIES:data_release
@@ -139,7 +79,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:b7d882a9fe89830f@monitoringmexico.podcast
-DTSTAMP:20261231T070408Z
+DTSTAMP:20270102T075528Z
 DTSTART;VALUE=DATE:20270204
 SUMMARY:🎙️ Pre-Decision Podcast + Poll (T-7)
 DESCRIPTION:T-7 before Banxico decision on 2027-02-11.\n\nAuto-triggers:\n 
@@ -151,7 +91,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:b9b08b85788ed983@monitoringmexico.podcast
-DTSTAMP:20261231T070408Z
+DTSTAMP:20270102T075528Z
 DTSTART;VALUE=DATE:20270211
 SUMMARY:🏦 Banxico Decision
 DESCRIPTION:Banxico monetary policy decision.\n\nPODCAST: Will trigger if P
@@ -163,7 +103,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:be14a11fea6ebe9b@monitoringmexico.podcast
-DTSTAMP:20261231T070408Z
+DTSTAMP:20270102T075528Z
 DTSTART;VALUE=DATE:20270225
 SUMMARY:📋 Minutes
 DESCRIPTION:Banxico: Minutas de Politica Monetaria\nTier: deep_dive\n\nPODC
@@ -174,7 +114,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:9715a235a7ef91f5@monitoringmexico.podcast
-DTSTAMP:20261231T070408Z
+DTSTAMP:20270102T075528Z
 DTSTART;VALUE=DATE:20270301
 SUMMARY:📈 CPI release (est.)
 DESCRIPTION:Estimated CPI data release.\nBased on last observation: 2026-12
@@ -188,7 +128,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:21b1e42712d3c6b7@monitoringmexico.podcast
-DTSTAMP:20261231T070408Z
+DTSTAMP:20270102T075528Z
 DTSTART;VALUE=DATE:20270301
 SUMMARY:📈 CommodityPrices release (est.)
 DESCRIPTION:Estimated CommodityPrices data release.\nBased on last observat
@@ -200,7 +140,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:81202c5f580972da@monitoringmexico.podcast
-DTSTAMP:20261231T070408Z
+DTSTAMP:20270102T075528Z
 DTSTART;VALUE=DATE:20270301
 SUMMARY:📈 BanxicoSPF release (est.)
 DESCRIPTION:Estimated BanxicoSPF data release.\nBased on last observation: 
@@ -211,7 +151,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:2972f3e744b9799c@monitoringmexico.podcast
-DTSTAMP:20261231T070408Z
+DTSTAMP:20270102T075528Z
 DTSTART;VALUE=DATE:20270301
 SUMMARY:📈 ConsumerConfidence release (est.)
 DESCRIPTION:Estimated ConsumerConfidence data release.\nBased on last obser
@@ -223,7 +163,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:9a1acdf6c7b21de7@monitoringmexico.podcast
-DTSTAMP:20261231T070408Z
+DTSTAMP:20270102T075528Z
 DTSTART;VALUE=DATE:20270301
 SUMMARY:📈 WageDynamics release (est.)
 DESCRIPTION:Estimated WageDynamics data release.\nBased on last observation
@@ -233,20 +173,8 @@ CATEGORIES:data_release
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:23fcabcaa5396164@monitoringmexico.podcast
-DTSTAMP:20261231T070408Z
-DTSTART;VALUE=DATE:20270301
-SUMMARY:📈 NonfinancialLending release (est.)
-DESCRIPTION:Estimated NonfinancialLending data release.\nBased on last obse
- rvation: 2026-12-31 + 30d cycle.\n\nPodcast threshold: {'type': 'any_new_d
- ata'}\nPODCAST: Triggers episode if new data arrives (monthly/quarterly wr
- apper).
-CATEGORIES:data_release
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:2621ece95e37898d@monitoringmexico.podcast
-DTSTAMP:20261231T070408Z
+DTSTAMP:20270102T075528Z
 DTSTART;VALUE=DATE:20270303
 SUMMARY:📋 Quarterly Report
 DESCRIPTION:Banxico: Informe Trimestral (Quarterly Inflation Report)\nTier:
@@ -256,8 +184,20 @@ CATEGORIES:publication
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:15964ed73adb73ae@monitoringmexico.podcast
+DTSTAMP:20270102T075528Z
+DTSTART;VALUE=DATE:20270303
+SUMMARY:📈 NonfinancialLending release (est.)
+DESCRIPTION:Estimated NonfinancialLending data release.\nBased on last obse
+ rvation: 2027-01-02 + 30d cycle.\n\nPodcast threshold: {'type': 'any_new_d
+ ata'}\nPODCAST: Triggers episode if new data arrives (monthly/quarterly wr
+ apper).
+CATEGORIES:data_release
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:0cd0d58e2eec543c@monitoringmexico.podcast
-DTSTAMP:20261231T070408Z
+DTSTAMP:20270102T075528Z
 DTSTART;VALUE=DATE:20270311
 SUMMARY:🎙️ Pre-Decision Podcast + Poll (T-7)
 DESCRIPTION:T-7 before Banxico decision on 2027-03-18.\n\nAuto-triggers:\n 
@@ -269,7 +209,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:58e77e05f87eadfc@monitoringmexico.podcast
-DTSTAMP:20261231T070408Z
+DTSTAMP:20270102T075528Z
 DTSTART;VALUE=DATE:20270318
 SUMMARY:🏦 Banxico Decision
 DESCRIPTION:Banxico monetary policy decision.\n\nPODCAST: Will trigger if P
@@ -281,7 +221,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:e50e2ab1f5fe0c24@monitoringmexico.podcast
-DTSTAMP:20261231T070408Z
+DTSTAMP:20270102T075528Z
 DTSTART;VALUE=DATE:20270328
 SUMMARY:📈 GDPNowcasting release (est.)
 DESCRIPTION:Estimated GDPNowcasting data release.\nBased on last observatio
@@ -294,7 +234,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:6afc9fe00d7df5ff@monitoringmexico.podcast
-DTSTAMP:20261231T070408Z
+DTSTAMP:20270102T075528Z
 DTSTART;VALUE=DATE:20270328
 SUMMARY:📈 HousePrice release (est.)
 DESCRIPTION:Estimated HousePrice data release.\nBased on last observation: 
@@ -307,7 +247,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:930ec8e3a1acb5b4@monitoringmexico.podcast
-DTSTAMP:20261231T070408Z
+DTSTAMP:20270102T075528Z
 DTSTART;VALUE=DATE:20270330
 SUMMARY:📈 Employment release (est.)
 DESCRIPTION:Estimated Employment data release.\nBased on last observation: 
@@ -320,7 +260,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:32bf26987169ce6c@monitoringmexico.podcast
-DTSTAMP:20261231T070408Z
+DTSTAMP:20270102T075528Z
 DTSTART;VALUE=DATE:20270330
 SUMMARY:📈 Productivity release (est.)
 DESCRIPTION:Estimated Productivity data release.\nBased on last observation
@@ -331,7 +271,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:6ddf5ce39e34d80b@monitoringmexico.podcast
-DTSTAMP:20261231T070408Z
+DTSTAMP:20270102T075528Z
 DTSTART;VALUE=DATE:20270331
 SUMMARY:📈 CPI release (est.)
 DESCRIPTION:Estimated CPI data release.\nBased on last observation: 2026-12
@@ -345,7 +285,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:0f55024f37351584@monitoringmexico.podcast
-DTSTAMP:20261231T070408Z
+DTSTAMP:20270102T075528Z
 DTSTART;VALUE=DATE:20270331
 SUMMARY:📈 CommodityPrices release (est.)
 DESCRIPTION:Estimated CommodityPrices data release.\nBased on last observat
@@ -357,7 +297,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:17c9a98493598b37@monitoringmexico.podcast
-DTSTAMP:20261231T070408Z
+DTSTAMP:20270102T075528Z
 DTSTART;VALUE=DATE:20270331
 SUMMARY:📈 BanxicoSPF release (est.)
 DESCRIPTION:Estimated BanxicoSPF data release.\nBased on last observation: 
@@ -368,7 +308,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:251e9ca1257ee02c@monitoringmexico.podcast
-DTSTAMP:20261231T070408Z
+DTSTAMP:20270102T075528Z
 DTSTART;VALUE=DATE:20270331
 SUMMARY:📈 ConsumerConfidence release (est.)
 DESCRIPTION:Estimated ConsumerConfidence data release.\nBased on last obser
@@ -380,7 +320,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:aba78fd3f885dbe3@monitoringmexico.podcast
-DTSTAMP:20261231T070408Z
+DTSTAMP:20270102T075528Z
 DTSTART;VALUE=DATE:20270331
 SUMMARY:📈 WageDynamics release (est.)
 DESCRIPTION:Estimated WageDynamics data release.\nBased on last observation
@@ -390,12 +330,12 @@ CATEGORIES:data_release
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:773297fe1de918f3@monitoringmexico.podcast
-DTSTAMP:20261231T070408Z
-DTSTART;VALUE=DATE:20270331
+UID:7119b9acc3c36457@monitoringmexico.podcast
+DTSTAMP:20270102T075528Z
+DTSTART;VALUE=DATE:20270402
 SUMMARY:📈 NonfinancialLending release (est.)
 DESCRIPTION:Estimated NonfinancialLending data release.\nBased on last obse
- rvation: 2026-12-31 + 30d cycle.\n\nPodcast threshold: {'type': 'any_new_d
+ rvation: 2027-01-02 + 30d cycle.\n\nPodcast threshold: {'type': 'any_new_d
  ata'}\nPODCAST: Triggers episode if new data arrives (monthly/quarterly wr
  apper).
 CATEGORIES:data_release
